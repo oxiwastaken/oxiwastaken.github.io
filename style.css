@@ -1,12 +1,100 @@
-body {
-    max-width: 650px;
-    margin: 40px auto;
-    padding: 0 20px;
-    font-family: system-ui, sans-serif;
-    line-height: 1.6;
+:root {
+    --header: #2f5f8f;
+    --page: #f1f1f5;
+    --text: #1d1d1f;
+    --link: #1f5f99;
 }
 
-h1 {
-    color: navy;
-    text-align: center;
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: var(--page);
+    color: var(--text);
+    font-family: system-ui, georgia, 'Times New Roman', Times, serif;
+    font-size: 1.2rem;
+    line-height: 1.5;
+}
+
+h1, h2, .site-name {
+    font-family: Optima, Candara, sans-serif;
+    line-height: 1.2;
+}
+
+a {
+    color: var(--link);
+    text-decoration: none;
+}
+
+.site-header {  
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: 12px 32px;
+    padding: 32px 48px;
+    background: var(--header);
+}
+
+.site-header a {
+    color:white;
+    text-decoration: none;
+}
+
+.site-name {
+    font-size: 1.6rem;
+    font-weight: bold;
+}
+
+nav {
+    display: flex;
+    gap: 20px;
+}
+
+nav a[aria-current="page"] {
+    border-bottom: 1px solid white;
+}
+
+.intro {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: start;
+    gap: 36px;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 72px 36px;
+}
+
+.intro img {
+    width: 100%;
+    height: auto;
+}
+
+.intro h1 {
+    margin-top: 0;
+}
+
+.intro figcaption {
+    font-size: 0.8rem;
+    color: #444444;
+}
+
+@media (max-width: 700px) {
+  .site-header {
+    padding: 20px;
+  }
+
+  .intro {
+    grid-template-columns: 1fr;
+    padding: 32px 20px;
+  }
+}
+
+@media (prefers-color-scheme: dark) {
+    :root {
+        --page: #1c1c1e;
+        --text: #e8e8ea;
+        --link: #7db8f0;
+    }
 }
