@@ -78,6 +78,7 @@ nav a[aria-current="page"] {
 .intro figcaption {
     font-size: 0.8rem;
     color: #444444;
+    text-align: center;
 }
 
 .post {
