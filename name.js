@@ -16,4 +16,7 @@ nameButton.addEventListener("click", () => {
     speechBubble.style.top = `${box.bottom + window.scrollY + 8}px`;
     document.body.appendChild(speechBubble);
     clicks++;
+    setTimeout(() => {
+        speechBubble.remove();
+    }, 2000);
 });
